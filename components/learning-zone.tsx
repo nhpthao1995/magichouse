@@ -55,11 +55,27 @@ export function LearningZone({ name, onBack, onQuizComplete, showFireworks, onFi
     },
     math: {
       title: t("quizMath", "title"),
-      questions: [
-        { question: t("quizMath", "q1"), options: ["1", "2", "3"], correctIndex: 1 },
-        { question: t("quizMath", "q2"), options: ["2", "3", "4"], correctIndex: 1 },
-        { question: t("quizMath", "q3"), options: ["4", "5", "6"], correctIndex: 1 },
-      ]
+      questions: Array.from({ length: 10 }, () => {
+        const a = Math.floor(Math.random() * 101);
+        const b = Math.floor(Math.random() * 101);
+        const correct = a + b;
+        const options = [
+          correct,
+          correct + Math.floor(Math.random() * 10) + 1,
+          Math.max(0, correct - (Math.floor(Math.random() * 10) + 1))
+        ];
+        // Shuffle options
+        for (let i = options.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [options[i], options[j]] = [options[j], options[i]];
+        }
+        const correctIndex = options.indexOf(correct);
+        return {
+          question: `${a} + ${b} = ?`,
+          options: options.map(String),
+          correctIndex
+        };
+      })
     },
     vietnamese: {
       title: t("quizVietnamese", "title"),
