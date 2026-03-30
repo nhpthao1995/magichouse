@@ -55,11 +55,21 @@ export function LearningZone({ name, onBack, onQuizComplete, showFireworks, onFi
     },
     math: {
       title: t("quizMath", "title"),
-      questions: [
-        { question: t("quizMath", "q1"), options: ["1", "2", "3"], correctIndex: 1 },
-        { question: t("quizMath", "q2"), options: ["2", "3", "4"], correctIndex: 1 },
-        { question: t("quizMath", "q3"), options: ["4", "5", "6"], correctIndex: 1 },
-      ]
+      questions: Array.from({ length: 10 }, () => {
+        const num1 = Math.floor(Math.random() * 101);
+        const num2 = Math.floor(Math.random() * 101);
+        const correctAnswer = num1 + num2;
+        const options = [
+          correctAnswer,
+          correctAnswer + Math.floor(Math.random() * 10) + 1,
+          Math.max(0, correctAnswer - (Math.floor(Math.random() * 10) + 1))
+        ].sort(() => Math.random() - 0.5);
+        return {
+          question: `${num1} + ${num2} = ?`,
+          options: options.map(String),
+          correctIndex: options.indexOf(correctAnswer)
+        };
+      })
     },
     vietnamese: {
       title: t("quizVietnamese", "title"),
