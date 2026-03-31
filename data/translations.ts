@@ -124,12 +124,19 @@ export const translations = {
     q3o3: { vi: "Con sư tử", en: "Lion" },
   },
 
-  // Quiz Questions - Math
+    // Quiz Questions - Math
   quizMath: {
     title: { vi: "Quiz Toán học", en: "Math Quiz" },
     q1: { vi: "1 + 1 = ?", en: "1 + 1 = ?" },
     q2: { vi: "5 - 2 = ?", en: "5 - 2 = ?" },
     q3: { vi: "2 + 3 = ?", en: "2 + 3 = ?" },
+    q4: { vi: "10 + 20 = ?", en: "10 + 20 = ?" },
+    q5: { vi: "50 - 30 = ?", en: "50 - 30 = ?" },
+    q6: { vi: "40 + 40 = ?", en: "40 + 40 = ?" },
+    q7: { vi: "70 - 20 = ?", en: "70 - 20 = ?" },
+    q8: { vi: "25 + 25 = ?", en: "25 + 25 = ?" },
+    q9: { vi: "100 - 45 = ?", en: "100 - 45 = ?" },
+    q10: { vi: "60 + 35 = ?", en: "60 + 35 = ?" },
   },
 
   // Quiz Questions - Vietnamese
