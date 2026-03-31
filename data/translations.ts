@@ -125,11 +125,11 @@ export const translations = {
   },
 
   // Quiz Questions - Math
-  quizMath: {
+    quizMath: {
     title: { vi: "Quiz Toán học", en: "Math Quiz" },
-    q1: { vi: "1 + 1 = ?", en: "1 + 1 = ?" },
-    q2: { vi: "5 - 2 = ?", en: "5 - 2 = ?" },
-    q3: { vi: "2 + 3 = ?", en: "2 + 3 = ?" },
+    q1: { vi: "45 + 32 = ?", en: "45 + 32 = ?" },
+    q2: { vi: "80 - 25 = ?", en: "80 - 25 = ?" },
+    q3: { vi: "36 + 47 = ?", en: "36 + 47 = ?" },
   },
 
   // Quiz Questions - Vietnamese

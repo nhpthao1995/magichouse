@@ -53,12 +53,12 @@ export function LearningZone({ name, onBack, onQuizComplete, showFireworks, onFi
         { question: t("quizAnimals", "q3"), options: [t("quizAnimals", "q3o1"), t("quizAnimals", "q3o2"), t("quizAnimals", "q3o3")], correctIndex: 1 },
       ]
     },
-    math: {
+        math: {
       title: t("quizMath", "title"),
       questions: [
-        { question: t("quizMath", "q1"), options: ["1", "2", "3"], correctIndex: 1 },
-        { question: t("quizMath", "q2"), options: ["2", "3", "4"], correctIndex: 1 },
-        { question: t("quizMath", "q3"), options: ["4", "5", "6"], correctIndex: 1 },
+        { question: t("quizMath", "q1"), options: ["76", "77", "78"], correctIndex: 1 },
+        { question: t("quizMath", "q2"), options: ["54", "55", "56"], correctIndex: 1 },
+        { question: t("quizMath", "q3"), options: ["82", "83", "84"], correctIndex: 1 },
       ]
     },
     vietnamese: {
